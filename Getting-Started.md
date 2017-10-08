@@ -24,3 +24,8 @@ will get you the latest version of pycent.
 >>> import pycent
 >>> pycent.percentage(10, 25)
 40.0
+```
+
+## Advanced usage
+### Specifying number of decimals for percent of a value
+```percentage``` can take an optional third value: the number of decimal places to round to.
